@@ -1,1 +1,0 @@
-console.log("THIS IS 1ST JAVASCRIPT HOME WORK ")
